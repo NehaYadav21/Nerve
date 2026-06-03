@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#1A1A2E">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🌍 Nerve"
+        android:textSize="28sp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select a language to start"
+        android:textSize="16sp"
+        android:textColor="#AAAAAA"
+        android:gravity="center"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btnHindi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🇮🇳 Hindi"
+        android:textSize="18sp"
+        android:backgroundTint="#E94560"
+        android:padding="14dp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnSpanish"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🇪🇸 Spanish"
+        android:textSize="18sp"
+        android:backgroundTint="#E94560"
+        android:padding="14dp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnFrench"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🇫🇷 French"
+        android:textSize="18sp"
+        android:backgroundTint="#E94560"
+        android:padding="14dp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnGerman"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🇩🇪 German"
+        android:textSize="18sp"
+        android:backgroundTint="#E94560"
+        android:padding="14dp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnJapanese"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🇯🇵 Japanese"
+        android:textSize="18sp"
+        android:backgroundTint="#E94560"
+        android:padding="14dp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnItalian"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🇮🇹 Italian"
+        android:textSize="18sp"
+        android:backgroundTint="#E94560"
+        android:padding="14dp"/>
+
+</LinearLayout>

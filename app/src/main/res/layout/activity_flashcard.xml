@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#1A1A2E">
+
+    <TextView
+        android:id="@+id/tvLanguageTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hindi"
+        android:textSize="22sp"
+        android:textColor="#E94560"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Flashcard -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="#16213E"
+        android:layout_marginBottom="24dp">
+
+        <TextView
+            android:id="@+id/tvWord"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hello"
+            android:textSize="36sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/tvTranslation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="नमस्ते"
+            android:textSize="28sp"
+            android:textColor="#E94560"/>
+
+    </LinearLayout>
+
+    <!-- Pronunciation Button -->
+    <Button
+        android:id="@+id/btnPronounce"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔊 Pronounce"
+        android:textSize="16sp"
+        android:backgroundTint="#0F3460"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Navigation Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/btnPrev"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="◀ Prev"
+            android:backgroundTint="#E94560"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btnNext"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Next ▶"
+            android:backgroundTint="#E94560"
+            android:layout_marginStart="8dp"/>
+
+    </LinearLayout>
+
+    <!-- Counter -->
+    <TextView
+        android:id="@+id/tvCounter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1 / 10"
+        android:textColor="#AAAAAA"
+        android:textSize="14sp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Go to Quiz Button -->
+    <Button
+        android:id="@+id/btnGoQuiz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Take Quiz 🧪"
+        android:textSize="16sp"
+        android:backgroundTint="#E94560"
+        android:padding="14dp"/>
+
+</LinearLayout>
