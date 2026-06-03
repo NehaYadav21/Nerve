@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1A1A2E">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fitness Tracker"
+            android:textSize="28sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Steps Card -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👟 Steps Today"
+            android:textSize="16sp"
+            android:textColor="#E94560"
+            android:layout_marginBottom="8dp"/>
+        <ProgressBar
+            android:id="@+id/progressSteps"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:max="10000"
+            android:progress="0"
+            android:progressTint="#E94560"
+            android:layout_marginBottom="4dp"/>
+        <TextView
+            android:id="@+id/tvSteps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0 / 10000 steps"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Calories Card -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔥 Calories Burned"
+            android:textSize="16sp"
+            android:textColor="#E94560"
+            android:layout_marginBottom="8dp"/>
+        <ProgressBar
+            android:id="@+id/progressCalories"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:max="2000"
+            android:progress="0"
+            android:progressTint="#E94560"
+            android:layout_marginBottom="4dp"/>
+        <TextView
+            android:id="@+id/tvCalories"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0 / 2000 calories"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Workouts Card -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💪 Workouts Done"
+            android:textSize="16sp"
+            android:textColor="#E94560"
+            android:layout_marginBottom="8dp"/>
+        <ProgressBar
+            android:id="@+id/progressWorkouts"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:max="5"
+            android:progress="0"
+            android:progressTint="#E94560"
+            android:layout_marginBottom="4dp"/>
+        <TextView
+            android:id="@+id/tvWorkouts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0 / 5 workouts"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="40dp"/>
+
+
+
+        <!-- Weekly Summary Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📅 Weekly Progress"
+            android:textSize="20sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Weekly Steps -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👟 Weekly Steps"
+            android:textSize="16sp"
+            android:textColor="#E94560"
+            android:layout_marginBottom="8dp"/>
+        <ProgressBar
+            android:id="@+id/progressWeeklySteps"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:max="70000"
+            android:progress="0"
+            android:progressTint="#E94560"
+            android:layout_marginBottom="4dp"/>
+        <TextView
+            android:id="@+id/tvWeeklySteps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0 / 70000 steps"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Weekly Calories -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔥 Weekly Calories"
+            android:textSize="16sp"
+            android:textColor="#E94560"
+            android:layout_marginBottom="8dp"/>
+        <ProgressBar
+            android:id="@+id/progressWeeklyCalories"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:max="14000"
+            android:progress="0"
+            android:progressTint="#E94560"
+            android:layout_marginBottom="4dp"/>
+        <TextView
+            android:id="@+id/tvWeeklyCalories"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0 / 14000 calories"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Weekly Workouts -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💪 Weekly Workouts"
+            android:textSize="16sp"
+            android:textColor="#E94560"
+            android:layout_marginBottom="8dp"/>
+        <ProgressBar
+            android:id="@+id/progressWeeklyWorkouts"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:max="35"
+            android:progress="0"
+            android:progressTint="#E94560"
+            android:layout_marginBottom="4dp"/>
+        <TextView
+            android:id="@+id/tvWeeklyWorkouts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0 / 35 workouts"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="40dp"/>
+
+
+
+        <!-- Add Data Button -->
+        <Button
+            android:id="@+id/btnAddData"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="+ Add Today's Data"
+            android:textSize="16sp"
+            android:backgroundTint="#E94560"
+            android:padding="14dp"/>
+
+    </LinearLayout>
+</ScrollView>
